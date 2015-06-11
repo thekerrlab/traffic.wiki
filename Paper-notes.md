@@ -12,6 +12,10 @@
 ## Key literature
 * ... 
 
+## Random notes
+### 2015-06-11
+* Decision: use Transportation Research B for easiest peer review
+
 ## TODO
 * Decide which models to use
 * Implement reaction time / inattention
