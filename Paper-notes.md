@@ -3,7 +3,11 @@
 * How do periods of inattention affect traffic dynamics?
 
 ## Models to use
-* ...
+1. Bando 98
+2. Orosz
+3. Human Driver
+4. Generalized Force
+5. Underwood
 
 ## Key literature
 * ... 
